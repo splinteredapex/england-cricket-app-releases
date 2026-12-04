@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.6.0",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.6.0/FollowOn.apk",
-  "notes": "- Commentary is now on the Match page: switch between Scorecard, BBC live and Ball by ball\n- Time controls moved to the top, under the header\n- Match name and dates shown in the header\n- Settings moved to the gear icon in the header; the bottom bar is now Results, Match, News\n- Charts removed"
+  "versionCode": 9,
+  "versionName": "1.7.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.7.0/FollowOn.apk",
+  "notes": "- Opens on spoiler-free Results with a Continue card for your match and position\n- Tap the match name in the header to change match; downloads moved to the header\n- Match page: innings scores on top with a context line (chase equation, or lead/trail and overs left today), then batters, bowler and ticker\n- Ball ticker resets each innings, with clearer over breaks\n- Start of innings jumps now land before the first ball\n- Pull down to refresh; duplicate match details, Change and refresh buttons removed"
 }
