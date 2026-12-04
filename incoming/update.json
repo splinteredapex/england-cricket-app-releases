@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3.1",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.3.1/FollowOn.apk",
-  "notes": "- TMS replays: searches every BBC sports station (Sports Extra 1-3, 5 Live, LW), not just the one in Settings\n- Finds overseas matches broadcast the evening before (UK time)\n- New: paste a BBC Sounds episode link to use that exact TMS programme (Paste link in the TMS bar, or Settings)\n- More BBC stream types tried, plus clearer TMS status and logging"
+  "versionCode": 6,
+  "versionName": "1.4.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.4.0/FollowOn.apk",
+  "notes": "- Smarter seeking: sessions and innings are worked out from the ball-by-ball clock (start of play, after lunch, after tea, rain restarts, new innings)\n- New previous/next session buttons; Jump to chips for each day in the time picker\n- Spoiler-safe: future sessions use scheduled times; restarts and innings only show once you've reached them\n- Tidier timeline bar: tap ±30s, hold for ±5 min; TMS line only shows when there's a problem; Go live moved up"
 }
