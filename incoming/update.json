@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.8.0",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.8.0/FollowOn.apk",
-  "notes": "- TMS only plays when the BBC schedule shows cricket on air (no more football)\n- Scorecard follows the commentary: it never shows a ball before it's called (adjustable delay in Settings; Sync tightens it)\n- Spoiler-safe controls: scrubber moved into the time drop-down; Go live only during the match, with a warning\n- TMS pill toggle; refined app icon\n- Cricket touches: seam-stitch borders, Lunch/Tea/Stumps states, Stumps card, red/white ball badge, scoreboard figures, Whites accent\n- BBC live text found automatically for the chosen match\n- Matches can be followed for 7 days (while BBC still has the TMS replay)"
+  "versionCode": 11,
+  "versionName": "1.8.1",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.8.1/FollowOn.apk",
+  "notes": "- Fixes TMS stuttering and the timeline jumping back to the start of the programme\n- Before coverage starts, TMS shows when it begins instead of an error\n- TMS is on by default\n- Results only lists matches you can still replay (last 7 days)"
 }
