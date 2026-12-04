@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.8.1",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.8.1/FollowOn.apk",
-  "notes": "- Fixes TMS stuttering and the timeline jumping back to the start of the programme\n- Before coverage starts, TMS shows when it begins instead of an error\n- TMS is on by default\n- Results only lists matches you can still replay (last 7 days)"
+  "versionCode": 12,
+  "versionName": "1.8.2",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.8.2/FollowOn.apk",
+  "notes": "- TMS problems show as a small red dot on the TMS pill; tap it for details and fixes (the layout no longer jumps)\n- Cleaner look: seam stitching and ball badge removed\n- Accent border under the title; thinner, darker line under the player\n- Score cards have a subtle grey border"
 }
