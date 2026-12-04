@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.0",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.4.0/FollowOn.apk",
-  "notes": "- Smarter seeking: sessions and innings are worked out from the ball-by-ball clock (start of play, after lunch, after tea, rain restarts, new innings)\n- New previous/next session buttons; Jump to chips for each day in the time picker\n- Spoiler-safe: future sessions use scheduled times; restarts and innings only show once you've reached them\n- Tidier timeline bar: tap ±30s, hold for ±5 min; TMS line only shows when there's a problem; Go live moved up"
+  "versionCode": 7,
+  "versionName": "1.5.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.5.0/FollowOn.apk",
+  "notes": "- Skip breaks: while playing, jumps over lunch, tea, rain delays, innings breaks and overnight (Settings, on by default)\n- TMS Sync button: tap just after you hear a wicket or boundary called and the audio lines up with the scorecard\n- Audio offset is now remembered separately for Live, Rewind and Replay\n- Day ready alerts: spoiler-free notification when each day's play is ready to watch (Settings; asks for notification permission when switched on)"
 }
