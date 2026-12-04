@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.1.0/FollowOn.apk",
-  "notes": "Day and time picker (Match › Day › Time, UK and venue time, rewind to an over). Rewind now works when the feed has no ball times (estimated). Finished matches open at the start. Accent colours, new header and footer."
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.2.0/FollowOn.apk",
+  "notes": "- Charts as at your point in the match: worm, runs per over and partnerships (tap or drag for detail)\n- Home-screen widget showing the score at your point, never ahead of you\n- Download a day for offline: scores, ball-by-ball, BBC text and the TMS replay\n- Update check every time the app opens, with these bullet-point notes"
 }
