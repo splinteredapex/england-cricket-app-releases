@@ -1,0 +1,26 @@
+name: Publish release
+# Pushing a signed build into incoming/ (FollowOn.apk + update.json) publishes it as a GitHub Release.
+on:
+  push:
+    branches: [main]
+    paths: ["incoming/update.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(jq -r .versionName incoming/update.json)
+          NOTES=$(jq -r .notes incoming/update.json)
+          test -f incoming/FollowOn.apk
+          gh release view "v$V" >/dev/null 2>&1 && { echo "v$V already published"; exit 0; }
+          gh release create "v$V" incoming/FollowOn.apk incoming/update.json \
+            --title "Follow On $V" --notes "$NOTES
+
+          Install: open this page on your Android phone, tap FollowOn.apk, then Open. Allow installs from your browser if asked." --latest
