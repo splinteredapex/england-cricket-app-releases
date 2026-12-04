@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.2.0/FollowOn.apk",
-  "notes": "- Charts as at your point in the match: worm, runs per over and partnerships (tap or drag for detail)\n- Home-screen widget showing the score at your point, never ahead of you\n- Download a day for offline: scores, ball-by-ball, BBC text and the TMS replay\n- Update check every time the app opens, with these bullet-point notes"
+  "versionCode": 4,
+  "versionName": "1.3.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.3.0/FollowOn.apk",
+  "notes": "- Ball-by-ball now comes from ESPN play-by-play, with exact ball times (fixes the 403 and makes rewind accurate)\n- TMS: more ways to find the BBC stream, plus a replay check in Source health\n- Results and Fixtures tabs. Scores stay hidden until you tap the eye. Upcoming matches are info only\n- Picking a match asks: replay from the start, resume where you left off, or choose a day and time\n- Match is now the big button in the centre of the bottom bar"
 }
