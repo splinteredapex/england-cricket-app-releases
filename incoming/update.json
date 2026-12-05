@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.12.2",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.12.2/FollowOn.apk",
-  "notes": "- Break skipping is now off by default (turn it on in Settings)"
+  "versionCode": 22,
+  "versionName": "1.13.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.13.0/FollowOn.apk",
+  "notes": "- Setup check on first open: shows what works on your phone and connection (TMS needs UK or a UK VPN)\n- Menu > Report a problem: send a quick note with the app's log\n- If the app ever closes unexpectedly, it offers to send a report next time\n- Help > Check my setup runs the check again"
 }
