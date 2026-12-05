@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "1.13.2",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.13.2/FollowOn.apk",
-  "notes": "- Jump to > Moment now lists points ahead of you too (e.g. Start of 2nd innings), with no times until you reach them\n- Future sessions land on their scheduled times, so nothing gives the game away"
+  "versionCode": 25,
+  "versionName": "1.14.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.14.0/FollowOn.apk",
+  "notes": "- Tablet layouts: landscape shows scores on the left and the match pages on the right; portrait puts scores and batters side by side\n- Results, News, Help and Settings stay a comfortable width on big screens\n- Phones unchanged"
 }
