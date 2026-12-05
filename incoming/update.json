@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "1.15.1",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.15.1/FollowOn.apk",
-  "notes": "- Roomier match cards: more space around the teams and date, and Continue gets its own line"
+  "versionCode": 30,
+  "versionName": "1.15.2",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.15.2/FollowOn.apk",
+  "notes": "- Tidier In Replay card: where you're up to and Continue sit together in one compact strip"
 }
