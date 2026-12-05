@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "1.12.0",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.12.0/FollowOn.apk",
-  "notes": "- Straw (the logo colour) is now the app's accent everywhere\n- Teal and the other colours are still in Settings"
+  "versionCode": 20,
+  "versionName": "1.12.1",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.12.1/FollowOn.apk",
+  "notes": "- Spoiler sweep: several small leaks closed (see notes in the chat)\n- Breaks are only skipped and labelled when more play is certain to follow\n- TMS shows Off air from the schedule outside playing hours\n- Undated news stories are hidden until you catch up\n- News: pull down to refresh\n- Media card now shows The Follow-On branding and logo"
 }
