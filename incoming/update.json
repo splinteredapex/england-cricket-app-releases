@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "1.14.1",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.14.1/FollowOn.apk",
-  "notes": "- Scorecard: dismissals show just how they were out (e.g. c David b Davies)\n- Fall of wickets uses surnames"
+  "versionCode": 27,
+  "versionName": "1.14.2",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.14.2/FollowOn.apk",
+  "notes": "- Results never show scores or the result: the reveal eye is gone"
 }
