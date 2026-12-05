@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.8.2",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.8.2/FollowOn.apk",
-  "notes": "- TMS problems show as a small red dot on the TMS pill; tap it for details and fixes (the layout no longer jumps)\n- Cleaner look: seam stitching and ball badge removed\n- Accent border under the title; thinner, darker line under the player\n- Score cards have a subtle grey border"
+  "versionCode": 13,
+  "versionName": "1.9.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.9.0/FollowOn.apk",
+  "notes": "- New player: point-in-time details on top; −10s, play/pause, +10s, Sync and TMS below (hold ±10s for ±5 min)\n- Jump menu: pick Time (hour/minute wheels), Over (over.ball) or Moment (start of play, session, innings), then Seek\n- Match page washes out while paused\n- Change match from the Results tab only\n- Quieter borders; the accent is toned down"
 }
