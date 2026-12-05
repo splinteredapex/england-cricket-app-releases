@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.10.1",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.10.1/FollowOn.apk",
-  "notes": "- Tour captions have a light grey border\n- Tour and pause now black out the page evenly"
+  "versionCode": 16,
+  "versionName": "1.10.2",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.10.2/FollowOn.apk",
+  "notes": "- More space between the play controls\n- Key moments: newest first, caption removed\n- Finished chases now say who won, not \"trail by\"\n- Theme now follows your phone (System) by default\n- Logo adapts to light and dark themes\n- TMS media card on the lock screen and in notifications: play/pause and ±10s move the whole replay, no score shown"
 }
