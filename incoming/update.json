@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.11.0",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.11.0/FollowOn.apk",
-  "notes": "- Renamed: The Follow-On\n- New, cleaner \"Follow from\" sheet when picking a match\n- Refresh buttons removed from Results and Fixtures: pull down to refresh"
+  "versionCode": 18,
+  "versionName": "1.11.1",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.11.1/FollowOn.apk",
+  "notes": "- New logo: Bail Pause, in straw yellow\n- \"Choose a point\" now opens right in the match sheet; you only enter the match after Seek\n- Fixed the glitchy sheet border"
 }
