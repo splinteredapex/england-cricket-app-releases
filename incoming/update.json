@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.9.0",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.9.0/FollowOn.apk",
-  "notes": "- New player: point-in-time details on top; −10s, play/pause, +10s, Sync and TMS below (hold ±10s for ±5 min)\n- Jump menu: pick Time (hour/minute wheels), Over (over.ball) or Moment (start of play, session, innings), then Seek\n- Match page washes out while paused\n- Change match from the Results tab only\n- Quieter borders; the accent is toned down"
+  "versionCode": 14,
+  "versionName": "1.10.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.10.0/FollowOn.apk",
+  "notes": "- Scores stay put at the top; swipe below for Scorecard, Charts, Key moments, BBC live, Ball by ball\n- New Key moments page: the five biggest moments so far\n- Charts are back\n- First-open tour, plus Help with Replay tour\n- Controls on one row; smaller play button; Sync as text; outlined TMS pill\n- Jump menu is a fixed height; Over jump is typed (over + ball), spoiler-safe\n- Go live moved into the jump menu\n- Download, Help and Settings in one menu\n- New floating nav pill\n- Ball ticker no longer scrolls"
 }
