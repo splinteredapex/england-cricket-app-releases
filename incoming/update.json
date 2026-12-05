@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.10.0",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.10.0/FollowOn.apk",
-  "notes": "- Scores stay put at the top; swipe below for Scorecard, Charts, Key moments, BBC live, Ball by ball\n- New Key moments page: the five biggest moments so far\n- Charts are back\n- First-open tour, plus Help with Replay tour\n- Controls on one row; smaller play button; Sync as text; outlined TMS pill\n- Jump menu is a fixed height; Over jump is typed (over + ball), spoiler-safe\n- Go live moved into the jump menu\n- Download, Help and Settings in one menu\n- New floating nav pill\n- Ball ticker no longer scrolls"
+  "versionCode": 15,
+  "versionName": "1.10.1",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.10.1/FollowOn.apk",
+  "notes": "- Tour captions have a light grey border\n- Tour and pause now black out the page evenly"
 }
