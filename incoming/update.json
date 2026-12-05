@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "1.13.1",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.13.1/FollowOn.apk",
-  "notes": "- Setup check no longer gets stuck: each check finishes within 10 seconds\n- Continue always works\n- Setup check restyled"
+  "versionCode": 24,
+  "versionName": "1.13.2",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.13.2/FollowOn.apk",
+  "notes": "- Jump to > Moment now lists points ahead of you too (e.g. Start of 2nd innings), with no times until you reach them\n- Future sessions land on their scheduled times, so nothing gives the game away"
 }
