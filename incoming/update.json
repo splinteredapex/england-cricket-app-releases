@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "1.11.1",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.11.1/FollowOn.apk",
-  "notes": "- New logo: Bail Pause, in straw yellow\n- \"Choose a point\" now opens right in the match sheet; you only enter the match after Seek\n- Fixed the glitchy sheet border"
+  "versionCode": 19,
+  "versionName": "1.12.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.12.0/FollowOn.apk",
+  "notes": "- Straw (the logo colour) is now the app's accent everywhere\n- Teal and the other colours are still in Settings"
 }
