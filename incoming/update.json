@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.14.2",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.14.2/FollowOn.apk",
-  "notes": "- Results never show scores or the result: the reveal eye is gone"
+  "versionCode": 28,
+  "versionName": "1.15.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.15.0/FollowOn.apk",
+  "notes": "- Tabs renamed: Matches and Replay\n- The match you're replaying is tagged In Replay on Matches, with where you're up to and a Continue button"
 }
