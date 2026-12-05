@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.12.1",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.12.1/FollowOn.apk",
-  "notes": "- Spoiler sweep: several small leaks closed (see notes in the chat)\n- Breaks are only skipped and labelled when more play is certain to follow\n- TMS shows Off air from the schedule outside playing hours\n- Undated news stories are hidden until you catch up\n- News: pull down to refresh\n- Media card now shows The Follow-On branding and logo"
+  "versionCode": 21,
+  "versionName": "1.12.2",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.12.2/FollowOn.apk",
+  "notes": "- Break skipping is now off by default (turn it on in Settings)"
 }
