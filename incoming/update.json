@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "1.16.0",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.16.0/FollowOn.apk",
-  "notes": "- Moments now follow the real day: after rain, a late start or changed hours, Start of play / After lunch / After tea land on the actual restart, never mid-break\n- The jump list still looks the same whatever happened (spoiler-safe)\n- Stumps waits if play ran late to make up time\n- Download any match for offline from the icon on its card in Matches: scores, ball-by-ball, BBC text and TMS audio, including days still to come\n- Wi-Fi only by default; manage or remove downloads in Settings"
+  "versionCode": 32,
+  "versionName": "1.16.1",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.16.1/FollowOn.apk",
+  "notes": "- Pausing no longer blacks out the screen\n- A small Paused tag shows on the score card instead"
 }
