@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "1.16.1",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.16.1/FollowOn.apk",
-  "notes": "- Pausing no longer blacks out the screen\n- A small Paused tag shows on the score card instead"
+  "versionCode": 33,
+  "versionName": "1.16.2",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.16.2/FollowOn.apk",
+  "notes": "- Ball ticker chips now have a razor-thin outline for extra clarity"
 }
