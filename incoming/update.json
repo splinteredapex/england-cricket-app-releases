@@ -2,5 +2,5 @@
   "versionCode": 35,
   "versionName": "1.18.0",
   "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.18.0/FollowOn.apk",
-  "notes": "- All times now show in your phone's time zone, labelled GMT or BST\n- Small print on the Replay page says which zone times are in, and how far ahead or behind the venue is\n- Match-start alerts use the same time zone"
+  "notes": "- TMS now tells you clearly when the BBC blocks it because your connection isn't in the UK (e.g. a VPN set to the Isle of Man or Channel Islands), with a one-time popup\n- TMS retries every minute while blocked, so it recovers by itself once you switch VPN server"
 }
