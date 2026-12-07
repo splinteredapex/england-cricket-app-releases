@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "1.16.2",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.16.2/FollowOn.apk",
-  "notes": "- Ball ticker chips now have a razor-thin outline for extra clarity"
+  "versionCode": 34,
+  "versionName": "1.17.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.17.0/FollowOn.apk",
+  "notes": "- New: a notification when an England match, or each scheduled day of a Test, is due to start (on by default; Settings to turn off)\n- Times come from the fixture list only, so it never hints at scores, delays or an early finish\n- Removed: Day ready alerts\n- Offline download notice is now silent and generic"
 }
