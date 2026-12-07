@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "1.18.0",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.18.0/FollowOn.apk",
+  "versionCode": 36,
+  "versionName": "1.18.1",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.18.1/FollowOn.apk",
   "notes": "- TMS now tells you clearly when the BBC blocks it because your connection isn't in the UK (e.g. a VPN set to the Isle of Man or Channel Islands), with a one-time popup\n- TMS retries every minute while blocked, so it recovers by itself once you switch VPN server"
 }
