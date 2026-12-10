@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "1.20.0",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.20.0/FollowOn.apk",
-  "notes": "- Follow any international team: pick teams in Settings (England stays on by default)\n- 'Include women's matches' now covers all your teams\n- BBC live text found for any two teams; TMS as before\n- Clock on the time control is never clipped"
+  "versionCode": 40,
+  "versionName": "1.21.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.21.0/FollowOn.apk",
+  "notes": "- Player names shown as J. Archer\n- Long team names shortened (e.g. CSA XI)\n- TMS button turns grey when TMS isn't available\n- Clock never cut off on smaller phones"
 }
