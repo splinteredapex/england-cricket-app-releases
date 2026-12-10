@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "1.19.0",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.19.0/FollowOn.apk",
-  "notes": "- Warnings now sit in a red box you can dismiss with the cross\n- Removed the Today at the Test highlights card\n- Ball ticker only shows whole balls"
+  "versionCode": 39,
+  "versionName": "1.20.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.20.0/FollowOn.apk",
+  "notes": "- Follow any international team: pick teams in Settings (England stays on by default)\n- 'Include women's matches' now covers all your teams\n- BBC live text found for any two teams; TMS as before\n- Clock on the time control is never clipped"
 }
