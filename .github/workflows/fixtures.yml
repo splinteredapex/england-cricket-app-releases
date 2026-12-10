@@ -1,12 +1,12 @@
-name: England fixtures
-# Every 15 minutes: copy England fixtures/results from ESPNcricinfo into the `data` branch (data/england.json),
-# which the web app reads. Free on a public repo. The data branch is a single commit, replaced each run.
+name: International fixtures
+# Every 15 minutes: copy each international team's fixtures/results from ESPNcricinfo into the `data` branch
+# (team-<id>.json, plus england.json for older builds), which the apps read. Free on a public repo. The data branch is a single commit, replaced each run.
 on:
   schedule:
     - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
   push:
-    branches: [claude/project-thread-g37pud]
+    branches: [claude/project-thread-6n7i5y]
     paths: ['scripts/fixtures.mjs', '.github/workflows/fixtures.yml']
 permissions:
   contents: write
@@ -14,21 +14,21 @@ concurrency: fixtures
 jobs:
   copy:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: scripts
       - name: Previous copy
-        run: git fetch --depth 1 origin data && git show FETCH_HEAD:england.json > /tmp/prev.json || true
-      - name: Fetch
         run: |
-          mkdir -p out && [ -f /tmp/prev.json ] && cp /tmp/prev.json out/england.json || true
-          node scripts/fixtures.mjs out
+          mkdir -p out
+          git fetch --depth 1 origin data && git archive FETCH_HEAD | tar -x -C out || true
+      - name: Fetch
+        run: node scripts/fixtures.mjs out
       - name: Publish
         if: always()
         run: |
           cd out && test -f england.json
-          git init -q && git checkout -q -b data && git add england.json
-          git -c user.name="fixtures bot" -c user.email="actions@users.noreply.github.com" commit -qm "England fixtures"
+          git init -q && git checkout -q -b data && git add *.json
+          git -c user.name="fixtures bot" -c user.email="actions@users.noreply.github.com" commit -qm "International fixtures"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" data
