@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "1.21.0",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.21.0/FollowOn.apk",
-  "notes": "- Player names shown as J. Archer\n- Long team names shortened (e.g. CSA XI)\n- TMS button turns grey when TMS isn't available\n- Clock never cut off on smaller phones"
+  "versionCode": 41,
+  "versionName": "1.22.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.22.0/FollowOn.apk",
+  "notes": "- Long breaks (lunch, tea, long rain delays): asks if you want to skip to the next ball (Progress or Dismiss). Never for drinks or short stoppages, and never gives anything away.\n- Jump to > Moment: new \"Next ball\" option."
 }
