@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "1.22.0",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.22.0/FollowOn.apk",
-  "notes": "- Long breaks (lunch, tea, long rain delays): asks if you want to skip to the next ball (Progress or Dismiss). Never for drinks or short stoppages, and never gives anything away.\n- Jump to > Moment: new \"Next ball\" option."
+  "versionCode": 42,
+  "versionName": "1.23.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.23.0/FollowOn.apk",
+  "notes": "- Remove a match from Matches: tap its card, then Remove from Matches (Undo straight after)\n- Restore removed matches in Settings > Removed matches\n- No start alerts for removed matches"
 }
