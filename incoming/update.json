@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "1.24.0",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.24.0/FollowOn.apk",
-  "notes": "- TMS now only plays commentary for the match you're following, never another game\n- Shows \"No TMS coverage for this match\" when the BBC isn't covering it\n- Pasted BBC Sounds links and offline downloads stay with their own match"
+  "versionCode": 44,
+  "versionName": "1.25.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.25.0/FollowOn.apk",
+  "notes": "- Moments is now a timeline: moments left to right, Live at the end of today, scroll sideways if needed\n- Next ball sits on your position on the timeline"
 }
