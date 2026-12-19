@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "1.25.0",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.25.0/FollowOn.apk",
-  "notes": "- Moments is now a timeline: moments left to right, Live at the end of today, scroll sideways if needed\n- Next ball sits on your position on the timeline"
+  "versionCode": 45,
+  "versionName": "1.25.1",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.25.1/FollowOn.apk",
+  "notes": "- BBC live text no longer repeats each paragraph"
 }
