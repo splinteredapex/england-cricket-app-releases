@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "1.27.4",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.27.4/FollowOn.apk",
-  "notes": "- Live: score, batters, ticker and charts now always agree (all follow the ball-by-ball feed)\n- BBC text waits for the ball-by-ball feed, so it can't show a wicket early"
+  "versionCode": 52,
+  "versionName": "1.27.5",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.27.5/FollowOn.apk",
+  "notes": "- Updates now download in your browser: tap Download, then tap the file to install\n- Removed the 'install apps' permission (fixes the Play Protect warning)"
 }
