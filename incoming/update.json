@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "1.26.0",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.26.0/FollowOn.apk",
-  "notes": "- BBC live text keeps BBC formatting (paragraphs, bold, italics)\n- BBC posts styled like BBC's cards, in your accent colour\n- Fixed repeated text in posts saved earlier\n- BBC updates checked more often, and missed days are found"
+  "versionCode": 47,
+  "versionName": "1.27.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.27.0/FollowOn.apk",
+  "notes": "- Match card redesigned: finished innings on the left, current innings on the right (score, over, batters, bowler)\n- Short team names (ENG, SA, AUS...)\n- Ticker card shows just the ticker, more room below"
 }
