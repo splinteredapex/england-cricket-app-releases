@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "1.27.3",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.27.3/FollowOn.apk",
-  "notes": "- Live: batters and bowler now always match the score (they could lag a few balls behind)"
+  "versionCode": 51,
+  "versionName": "1.27.4",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.27.4/FollowOn.apk",
+  "notes": "- Live: score, batters, ticker and charts now always agree (all follow the ball-by-ball feed)\n- BBC text waits for the ball-by-ball feed, so it can't show a wicket early"
 }
