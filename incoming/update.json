@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "1.27.5",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.27.5/FollowOn.apk",
-  "notes": "- Updates now download in your browser: tap Download, then tap the file to install\n- Removed the 'install apps' permission (fixes the Play Protect warning)"
+  "versionCode": 53,
+  "versionName": "1.28.0",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.28.0/FollowOn.apk",
+  "notes": "- Moments timeline: your day and your point sit in the middle\n- Dotted line into Live; the button reads Go live when Live is picked"
 }
