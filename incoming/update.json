@@ -1,6 +1,6 @@
 {
-  "versionCode": 49,
-  "versionName": "1.27.2",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.27.2/FollowOn.apk",
-  "notes": "- BBC live cards get the grey border\n- BBC live text always follows your replay point (no day pills, no remove button)"
+  "versionCode": 50,
+  "versionName": "1.27.3",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.27.3/FollowOn.apk",
+  "notes": "- Live: batters and bowler now always match the score (they could lag a few balls behind)"
 }
