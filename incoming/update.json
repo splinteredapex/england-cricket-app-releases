@@ -1,6 +1,6 @@
 {
-  "versionCode": 48,
-  "versionName": "1.27.1",
-  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.27.1/FollowOn.apk",
-  "notes": "- Worm and score now always match: fixed a ball that could carry the whole score so far\n- Matches saved with the wrong totals are repaired automatically"
+  "versionCode": 49,
+  "versionName": "1.27.2",
+  "apk": "https://github.com/splinteredapex/england-cricket-app-releases/releases/download/v1.27.2/FollowOn.apk",
+  "notes": "- BBC live cards get the grey border\n- BBC live text always follows your replay point (no day pills, no remove button)"
 }
